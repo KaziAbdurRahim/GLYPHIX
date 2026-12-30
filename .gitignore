@@ -8,3 +8,5 @@ android/app/build/
 ios/App/Pods/
 *.log
 
+.vercel
+.env*

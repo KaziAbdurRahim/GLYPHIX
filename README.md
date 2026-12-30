@@ -1,4 +1,5 @@
 # GLYPHIX
+
 **Your Images. Infinite Expressions.**  
 Created by [Kazi Abdur Rahim](https://kaziabdurrahim.com/).
 
@@ -71,4 +72,20 @@ public/ — web brand assets, manifest
 
 The original earlier master prompt was not available in the workspace or Library search; this implementation covers the requirements provided in the current specification. Seven Node tests passed (model, renderer and service-worker generation). Standalone model/render/worker/export TypeScript checking passed and all application TS/TSX source transpiled without syntax errors. Dependency registry unavailable during generation, so full Next.js dependency-aware typecheck/build, PWA browser QA and native device QA must be run after installing dependencies. Android/iOS platform projects are generated with cap add, not included as prebuilt binaries. App is not yet publicly deployed. Run the acceptance checklist in MASTER_SPEC.md before release. iOS needs macOS/Xcode.
 
+## License
 
+This project is licensed under the **MIT License**.
+
+Copyright (c) 2026 Kazi Abdur Rahim.
+
+Permission is granted to use, copy, modify, merge, publish, distribute, sublicense, and sell copies of this software, provided that the original copyright notice and license terms are included.
+
+The software is provided "AS IS", without warranty of any kind, express or implied.
+
+For the complete license terms, see the LICENSE file.
+
+---
+
+**GLYPHIX — Your Images. Infinite Expressions.**
+
+Created by [Kazi Abdur Rahim](https://kaziabdurrahim.com/).
