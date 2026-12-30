@@ -1,0 +1,3 @@
+/// <reference lib="webworker" />
+self.addEventListener('message',(event:MessageEvent<{image:ImageBitmap;cols:number;rows:number;background:string;id:number}>)=>{const {image,cols,rows,background,id}=event.data;try{const canvas=new OffscreenCanvas(cols,rows);const ctx=canvas.getContext('2d')!;ctx.fillStyle=background;ctx.fillRect(0,0,cols,rows);ctx.drawImage(image,0,0,cols,rows);const data=ctx.getImageData(0,0,cols,rows).data;(self as unknown as DedicatedWorkerGlobalScope).postMessage({id,cols,rows,data},[data.buffer]);}catch(err){(self as unknown as DedicatedWorkerGlobalScope).postMessage({id,error:String(err)});}finally{image.close();}});export {};
+
